@@ -14,8 +14,8 @@ spec:
     spec:
       containers:
         - name: backend
-          image: 1273922_kenny_uziel_sical_menjivar-backend:latest
-          imagePullPolicy: IfNotPresent
+          image: us-central1-docker.pkg.dev/optical-legend-496900-m8/repo-virtualizacion/backend:1.0
+          imagePullPolicy: Always
           ports:
             - containerPort: 5500
           env:
