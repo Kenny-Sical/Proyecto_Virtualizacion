@@ -1,0 +1,45 @@
+
+> npx
+> create-vue frontendC:\Users\sical\OneDrive\Escritorio\U\Ciclo 9\Virtualización\Proyecto\docker\1273922_Kenny_Uziel_Sical_Menjivar create vue@latest frontend
+
+T  Vue.js - The Progressive JavaScript Framework
+[?25l|
+*  Package name:
+|  frontendc-users-sical-onedrive-escritorio-u-ciclo█
+—
+[999D[4A[1B[Jo  Package name:
+|  frontendc-users-sical-onedrive-escritorio-u-ciclo
+[?25h[?25l|
+*  Use TypeScript?
+|  > Yes /   No
+—
+[999D[4A[1B[Jo  Use TypeScript?
+|  Yes
+[?25h[?25l|
+*  Select features to include in your project: [2m(↑/↓ to navigate, space to [22m
+|  [2mselect, a to toggle all, enter to confirm)[22m
+|  [•] JSX Support
+|  [ ] Router (SPA development)
+|  [ ] Pinia (state management)
+|  [ ] Vitest (unit testing)
+|  [ ] End-to-End Testing
+|  [ ] Linter (error prevention)
+|  [ ] Prettier (code formatting)
+—
+[999D[11A[1B[Jo  Select features to include in your project: [2m(↑/↓ to navigate, space to [22m
+|  [2mselect, a to toggle all, enter to confirm)[22m
+|  none
+[?25h[?25l|
+*  Select experimental features to include in your project: [2m(↑/↓ to navigate, [22m
+|  [2mspace to select, a to toggle all, enter to confirm)[22m
+|  [•] Replace Prettier with Oxfmt
+|  [ ] Vue 3.6 (beta)
+—
+[999D[6A[3B[J|  [ ] Replace Prettier with Oxfmt
+|  [•] Vue 3.6 (beta)
+—
+[999D[6A[1B[Jx  Select experimental features to include in your project: [2m(↑/↓ to navigate, [22m
+|  [2mspace to select, a to toggle all, enter to confirm)[22m
+|
+[?25h—  [31m✖[39m Operation cancelled
+
